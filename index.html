@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Digital Marketing Tools · Reviews & Guides</title>
+    <!-- META DESCRIPTION -->
+    <meta name="description" content="Expert reviews of the best digital marketing tools. Compare SEO software, content marketing platforms, and analytics tools. Updated for 2024.">
+    <!-- GOOGLE FONTS / CLEAN MODERN TYPOGRAPHY -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FONT AWESOME (FREE ICONS) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --primary: #2563EB;      /* trust blue */
+            --secondary: #7C3AED;    /* accent purple */
+            --background: #FFFFFF;
+            --text: #1F2937;
+            --light-gray: #F3F4F6;
+            --border-light: #E5E7EB;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4, .h1, .h2, .h3 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+        h1 { font-size: 2.5rem; font-weight: 700; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        p { margin-bottom: 1rem; }
+        a { text-decoration: none; color: var(--primary); font-weight: 500; transition: all 0.2s; }
+        a:hover { color: var(--secondary); }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        /* buttons / CTA */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            font-weight: 600;
+            padding: 0.75rem 1.8rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .btn:hover {
+            background-color: var(--secondary);
+            color: white;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        /* header & navigation */
+        .site-header {
+            background: white;
+            border-bottom: 1px solid var(--border-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            color: var(--primary);
+        }
+        .logo span {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .nav-menu a {
+            color: var(--text);
+            font-weight: 500;
+        }
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        .menu-icon {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        /* cards & grids */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 2rem;
+        }
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 1.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid var(--border-light);
+            transition: transform 0.1s ease;
+        }
+        .card:hover {
+            box-shadow: 0 12px 20px rgba(0,0,0,0.03);
+        }
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #EEF2F6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #9CA3AF;
+            font-size: 0.9rem;
+        }
+        .card-content {
+            padding: 1.5rem;
+        }
+        .badge {
+            background: var(--light-gray);
+            padding: 0.3rem 0.8rem;
+            border-radius: 2rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .rating {
+            color: #FBBF24;
+            font-weight: 600;
+            margin: 0.5rem 0;
+        }
+        .category-pill {
+            background: var(--light-gray);
+            padding: 0.5rem 1.2rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin: 0.25rem;
+            color: var(--text);
+        }
+        .category-pill:hover {
+            background: var(--primary);
+            color: white;
+        }
+        .footer {
+            background: var(--light-gray);
+            padding: 3rem 0;
+            margin-top: 4rem;
+            border-top: 1px solid var(--border-light);
+        }
+        /* affiliate boxes */
+        .affiliate-cta {
+            background: linear-gradient(145deg, #F9FAFB, #FFFFFF);
+            border-left: 6px solid var(--primary);
+            padding: 2rem;
+            border-radius: 1rem;
+            margin: 2.5rem 0;
+            box-shadow: 0 8px 15px rgba(37,99,235,0.08);
+        }
+        .pros-cons {
+            display: flex;
+            gap: 2rem;
+            background: var(--light-gray);
+            padding: 1.5rem;
+            border-radius: 1rem;
+        }
+        .pros { color: var(--success); }
+        .cons { color: #DC2626; }
+        .faq-item {
+            border-bottom: 1px solid var(--border-light);
+            padding: 1.2rem 0;
+        }
+        /* table of contents */
+        .toc-sticky {
+            background: #F9FAFB;
+            padding: 1.5rem;
+            border-radius: 0.8rem;
+            position: sticky;
+            top: 90px;
+            margin-bottom: 2rem;
+        }
+        .toc-sticky ul { list-style: none; }
+        .toc-sticky li { margin: 0.7rem 0; }
+        .toc-sticky a { color: var(--text); }
+        .toc-sticky a:hover { color: var(--primary); }
+        /* breadcrumb schema */
+        .breadcrumb {
+            padding: 0.75rem 0;
+            color: #6B7280;
+            font-size: 0.9rem;
+        }
+        /* mobile */
+        @media (max-width: 1024px) {
+            .grid-4 { grid-template-columns: repeat(2,1fr); }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+            .nav-menu { display: none; }
+            .menu-icon { display: block; }
+            .header-flex { flex-wrap: wrap; }
+            .toc-sticky { position: relative; top: 0; }
+            .pros-cons { flex-direction: column; }
+        }
+        /* dummy images via bg */
+        .dummy-img {
+            background: #E0E7FF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 1.2rem;
+        }
+        /* example article page simulation */
+        .article-meta {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            color: #6B7280;
+            margin: 1rem 0;
+        }
+        .author-avatar {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid var(--border-light);
+            margin: 2rem 0;
+        }
+        .disclosure {
+            font-size: 0.85rem;
+            color: #6B7280;
+            background: #FFF9E6;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+        }
+        /* comparison table */
+        .comp-row {
+            display: flex;
+            border-bottom: 1px solid var(--border-light);
+            padding: 1rem 0;
+        }
+        .comp-row > div { flex: 1; }
+        .best-value {
+            background: #ECFDF5;
+            border-radius: 0.5rem;
+            padding: 0.25rem 1rem;
+            display: inline-block;
+            color: var(--success);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <!-- SITE HEADER (sticky) -->
+    <header class="site-header">
+        <div class="container header-flex">
+            <div class="logo">Tool<span>Review</span>.io</div>
+            <nav class="nav-menu">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Blog</a>
+                <a href="#">Categories</a>
+                <a href="#">Resources</a>
+                <a href="#">Recommendations</a>
+                <a href="#" class="btn" style="padding: 0.5rem 1.5rem;">Contact</a>
+            </nav>
+            <div class="menu-icon"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT = HOMEPAGE + ARTICLE + ELEMENTS to show full design -->
+    <main class="container">
+        <!-- BREADCRUMB (schema example) -->
+        <div class="breadcrumb">
+            <span>🏠 Home</span> > <span>Blog</span> > <span>SEO Tools</span>
+        </div>
+
+        <!-- HERO SECTION (homepage) -->
+        <section style="padding: 2rem 0 1rem;">
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <h1>Discover the Best Digital Marketing Tools</h1>
+                    <p style="font-size: 1.3rem; color: #4B5563;">Expert reviews, comparisons, and guides to help you grow your business — without the fluff.</p>
+                    <div style="display: flex; gap: 1rem; margin: 2rem 0;">
+                        <a href="#" class="btn">Browse Reviews →</a>
+                        <a href="#" class="btn btn-outline">Latest Guides</a>
+                    </div>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <span class="badge">📊 SEO tools</span>
+                        <span class="badge">✍️ Content</span>
+                        <span class="badge">📈 Analytics</span>
+                        <span class="badge">📧 Email</span>
+                    </div>
+                </div>
+                <div class="dummy-img" style="height: 300px; border-radius: 1.5rem;">
+                    <i class="fas fa-chart-line" style="font-size: 4rem; opacity: 0.5;"></i> 
+                    <span style="margin-left: 0.5rem;">hero visual</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED CATEGORIES (4-col) -->
+        <section style="margin: 4rem 0;">
+            <h2>Explore by category</h2>
+            <div class="grid-4">
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-search"></i> SEO</div><div class="card-content"><h3>SEO tools</h3><p>Ahrefs, Semrush, Moz & more</p><a href="#">10+ reviews →</a></div></div>
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-pen"></i> Content</div><div class="card-content"><h3>Content marketing</h3><p>Frase, Surfer, Clearscope</p><a href="#">8 reviews →</a></div></div>
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-chart-bar"></i> Analytics</div><div class="card-content"><h3>Analytics</h3><p>Google, Mixpanel, Amplitude</p><a href="#">6 reviews →</a></div></div>
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-envelope"></i> Email</div><div class="card-content"><h3>Email marketing</h3><p>ConvertKit, Mailchimp, Klaviyo</p><a href="#">12 reviews →</a></div></div>
+            </div>
+        </section>
+
+        <!-- FEATURED ARTICLE (pillar content) -->
+        <section style="background: var(--light-gray); padding: 2rem; border-radius: 2rem; margin: 4rem 0;">
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <span class="badge" style="background: var(--primary); color: white;">📌 featured review</span>
+                    <h2 style="margin-top: 1rem;">Best SEO Tools 2024: Hands-on tested</h2>
+                    <p>We spent 200+ hours testing 25+ SEO platforms to find the perfect fit for agencies, freelancers, and in-house teams.</p>
+                    <div style="display: flex; gap: 2rem; margin: 1.5rem 0;">
+                        <div><i class="fas fa-check-circle" style="color:var(--success);"></i> Data-driven</div>
+                        <div><i class="fas fa-clock"></i> Updated Jan 2024</div>
+                    </div>
+                    <a href="#" class="btn">Read full comparison</a>
+                </div>
+                <div class="dummy-img" style="height: 240px; border-radius: 1rem;"><i class="fas fa-chart-simple"></i> SEO tool chart</div>
+            </div>
+        </section>
+
+        <!-- RECENT POSTS grid 3-col -->
+        <section style="margin: 3rem 0;">
+            <h2>Fresh from the blog</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-img dummy-img"><i class="fas fa-camera"></i> img</div>
+                    <div class="card-content">
+                        <span class="badge">SEO</span>
+                        <h3>Ahrefs vs SEMrush: which wins?</h3>
+                        <p>Detailed comparison of features, pricing, and usability.</p>
+                        <div class="rating">★★★★½ (4.7)</div>
+                        <a href="#">Read review →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img dummy-img"><i class="fas fa-camera"></i> img</div>
+                    <div class="card-content">
+                        <span class="badge">Analytics</span>
+                        <h3>Google Analytics 4: complete guide</h3>
+                        <p>Set up GA4 like a pro and track what matters.</p>
+                        <div class="rating">★★★★☆ (4.5)</div>
+                        <a href="#">Read guide →</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img dummy-img"><i class="fas fa-camera"></i> img</div>
+                    <div class="card-content">
+                        <span class="badge">Email</span>
+                        <h3>ConvertKit vs ActiveCampaign 2024</h3>
+                        <p>Which email tool scales better? We tested both.</p>
+                        <div class="rating">★★★★★ (5.0)</div>
+                        <a href="#">Read comparison →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER + AFFILIATE DISCLOSURE (hybrid) -->
+        <section style="background: var(--primary); color: white; padding: 3rem; border-radius: 2rem; text-align: center; margin: 4rem 0;">
+            <h2 style="color: white;">Get exclusive deals & tips</h2>
+            <p style="margin-bottom: 2rem;">Join 10,000+ marketers who get our weekly newsletter (plus affiliate discounts)</p>
+            <form style="display: flex; max-width: 500px; margin: 0 auto; gap: 0.5rem;">
+                <input type="email" placeholder="Your email" style="flex:1; padding: 0.9rem; border-radius: 0.5rem; border: none;">
+                <button class="btn" style="background: white; color: var(--primary);">Subscribe</button>
+            </form>
+            <p class="disclosure" style="margin-top: 2rem; color: #DBEAFE; background: rgba(255,255,255,0.1);">We only send valuable content. Unsubscribe anytime.</p>
+        </section>
+
+        <!-- POPULAR COMPARISONS (2-col cards) -->
+        <section style="margin: 4rem 0;">
+            <h2>Popular comparisons</h2>
+            <div class="grid-2">
+                <div class="card" style="display: flex; flex-direction: row; padding: 0;">
+                    <div class="dummy-img" style="width: 120px; height: 120px; margin: 1rem;"><i class="fas fa-scale-balanced"></i></div>
+                    <div class="card-content"><h3>Ahrefs vs Semrush</h3><p>Which SEO suite gives more ROI?</p><span class="badge">updated today</span></div>
+                </div>
+                <div class="card" style="display: flex; flex-direction: row; padding: 0;">
+                    <div class="dummy-img" style="width: 120px; height: 120px; margin: 1rem;"><i class="fas fa-scale-balanced"></i></div>
+                    <div class="card-content"><h3>HubSpot vs Salesforce</h3><p>CRM for marketing teams</p><span class="badge">trending</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INDIVIDUAL ARTICLE PAGE SNIPPET (to show full design) -->
+        <hr>
+        <h2 style="margin: 2rem 0 0;">🔍 Example: full article layout (Semrush review)</h2>
+        <div class="grid-2" style="gap: 3rem;">
+            <!-- left column = TOC + article body -->
+            <div>
+                <div class="toc-sticky">
+                    <h3>📋 Table of contents</h3>
+                    <ul>
+                        <li><a href="#">1. Introduction</a></li>
+                        <li><a href="#">2. Key features</a></li>
+                        <li><a href="#">3. Pros & Cons</a></li>
+                        <li><a href="#">4. Pricing</a></li>
+                        <li><a href="#">5. Alternatives</a></li>
+                        <li><a href="#">6. Verdict</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="article-meta">
+                        <span class="author-avatar">JD</span>
+                        <div><strong>Jamie Doe</strong> · updated Mar 15, 2024 · 12 min read</div>
+                    </div>
+                    <h1>Semrush Review 2024: Is it still the king of SEO?</h1>
+                    <div class="dummy-img" style="width:100%; height: 280px; border-radius:1rem;"><i class="fas fa-chart-pie"></i> Semrush dashboard</div>
+                    
+                    <!-- mid article affiliate cta -->
+                    <div class="affiliate-cta">
+                        <h3 style="margin-bottom: 0.5rem;">🚀 Ready to try Semrush?</h3>
+                        <p>Get 20% off your first 6 months with our exclusive link.</p>
+                        <a href="#" class="btn">Claim Discount <i class="fas fa-arrow-right"></i></a>
+                        <span class="disclosure" style="margin-left: 1rem;">affiliate link</span>
+                    </div>
+
+                    <p><strong>Overview:</strong> Semrush is one of the most comprehensive SEO toolsets … (dummy content) we tested keyword database, backlink analytics, and site audit.</p>
+
+                    <!-- pros/cons -->
+                    <div class="pros-cons">
+                        <div class="pros"><i class="fas fa-check-circle"></i> <strong>Pros</strong><br>✔ Massive database<br>✔ User-friendly reports<br>✔ 55+ tools</div>
+                        <div class="cons"><i class="fas fa-times-circle"></i> <strong>Cons</strong><br>✘ Pricey for startups<br>✘ Learning curve</div>
+                    </div>
+
+                    <!-- pricing table block -->
+                    <h3>Pricing plans</h3>
+                    <div style="background: #F9FAFB; border-radius: 1rem; padding: 1.5rem;">
+                        <div class="comp-row"><div>Pro</div><div>$129/mo</div><div><span class="best-value">best value</span></div></div>
+                        <div class="comp-row"><div>Guru</div><div>$249/mo</div><div></div></div>
+                        <div class="comp-row"><div>Business</div><div>$499/mo</div><div></div></div>
+                    </div>
+
+                    <!-- FAQ schema example -->
+                    <div style="margin: 2rem 0;">
+                        <h3>FAQ</h3>
+                        <div class="faq-item"><strong>Q: Does Semrush offer a free trial?</strong><br>A: Yes, 7-day trial for $7 (limited features).</div>
+                        <div class="faq-item"><strong>Q: Is Semrush good for beginners?</strong><br>A: It has a learning curve but lots of tutorials.</div>
+                    </div>
+
+                    <!-- author bio -->
+                    <div style="display: flex; gap: 1.5rem; background: var(--light-gray); padding: 1.5rem; border-radius: 1rem;">
+                        <div class="author-avatar" style="width: 64px; height: 64px;">JD</div>
+                        <div><strong>Jamie Doe</strong> – SEO specialist with 8 years of agency experience. Reviewed 100+ tools.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- right sidebar (related + newsletter) -->
+            <aside>
+                <div class="card" style="padding: 1.5rem;">
+                    <h3>📌 Related posts</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="#">Ahrefs vs Semrush 2024</a></li>
+                        <li><a href="#">Best keyword research tools</a></li>
+                        <li><a href="#">Moz Pro review: still relevant?</a></li>
+                    </ul>
+                    <hr>
+                    <h4>⭐ Top recommendation</h4>
+                    <p><strong>Semrush</strong> – all-in-one SEO suite</p>
+                    <a href="#" class="btn" style="width:100%; text-align: center;">Visit Semrush →</a>
+                </div>
+            </aside>
+        </div>
+
+        <!-- AFFILIATE RECOMMENDATIONS PAGE snippet (best picks) -->
+        <hr>
+        <section style="margin: 4rem 0;">
+            <h2>🏆 our top recommendations</h2>
+            <div class="grid-3">
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-crown"></i> Overall best</div><div class="card-content"><h3>Semrush</h3><p>★★★★★ 5/5<br>Best for SEO & PPC</p><a href="#" class="btn">Visit site</a></div></div>
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-seedling"></i> Beginner</div><div class="card-content"><h3>Moz Pro</h3><p>★★★★☆ 4.5/5<br>Easiest to learn</p><a href="#" class="btn">Visit site</a></div></div>
+                <div class="card"><div class="card-img dummy-img"><i class="fas fa-chart-line"></i> Value</div><div class="card-content"><h3>Ahrefs</h3><p>★★★★½ 4.7/5<br>Best backlink tool</p><a href="#" class="btn">Visit site</a></div></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (complete) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-4" style="margin-bottom: 2rem;">
+                <div><h4>ToolReview.io</h4><p>Independent reviews since 2023</p></div>
+                <div><h4>Categories</h4><a href="#">SEO</a> · <a href="#">Content</a> · <a href="#">Analytics</a></div>
+                <div><h4>Legal</h4><a href="#">Privacy</a> · <a href="#">Affiliate disclosure</a></div>
+                <div><h4>Follow</h4><i class="fab fa-twitter"></i> <i class="fab fa-linkedin"></i> <i class="fab fa-youtube"></i></div>
+            </div>
+            <div style="text-align: center; font-size:0.9rem; color: #6B7280;">
+                © 2024 ToolReview.io — When you purchase through links, we may earn a commission.
+            </div>
+        </div>
+    </footer>
+
+    <!-- dummy scripts / nothing heavy (fast loading) -->
+</body>
+</html>
